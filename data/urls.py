@@ -1,0 +1,1 @@
+url: str = 'https://ez-route.stand.praktikum-services.ru/'
